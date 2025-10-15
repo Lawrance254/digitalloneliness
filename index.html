@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digital Loneliness — Calm Layout</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fb;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #ffffff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: #0d3b66 !important;
+    }
+    .nav-link {
+      color: #555 !important;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      color: #0d3b66 !important;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(90deg, #b5c6e0, #e3ecf8);
+      color: #0d3b66;
+      border-radius: 12px;
+      padding: 90px 20px;
+      text-align: center;
+      margin-top: 70px;
+    }
+    .hero button {
+      border-radius: 50px;
+      padding: 10px 25px;
+      font-weight: 500;
+      background: #0d3b66;
+      color: white;
+      border: none;
+    }
+    .hero button:hover { background: #1c4e88; }
+
+    section { padding: 80px 0; }
+
+    h1, h3 { color: #0d3b66; font-weight: 700; }
+
+    .wirebox {
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 1.5rem;
+    }
+
+    /* Reduced image height */
+    .section-img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    .quote-box {
+      background: #f9fafc;
+      border-left: 4px solid #a3b5d1;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    .stat-box {
+      background: #ffffff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      border-radius: 8px;
+      padding: 1rem;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* Taller footer */
+    footer {
+      background: #0d3b66;
+      color: #f8f9fa;
+      padding: 60px 0;
+    }
+    footer a { color: #f8f9fa; margin: 0 10px; transition: 0.3s; }
+    footer a:hover { color: #bcd4f6; }
+
+    @media (max-width: 767.98px) {
+      .hero { padding: 50px 20px; }
+      .section-img { max-height: 200px; }
+      section { padding: 60px 0; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Digital Loneliness</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <h1>Finding Connection Beyond the Screen Divide</h1>
+    <p class="lead mt-3">Discover how to reconnect with people and yourself in the digital age.</p>
+    <button class="mt-3"><i class="fa fa-heart me-2"></i>Learn How to Reconnect</button>
+  </div>
+</section>
+
+<!-- Section 1 -->
+<section id="about">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+      <div class="col-md-6">
+        <h3>The Hidden Cost of Connectivity</h3>
+        <div class="wirebox mt-3">
+          <p>Constant connectivity can often deepen our sense of loneliness. Let’s explore how digital interactions can affect real-world relationships.</p>
+          <div class="quote-box mt-3">
+            <strong>Maya</strong>
+            <p>“Sometimes, the more we connect online, the more disconnected I feel.”</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 text-center">
+<img src="imageA.jpg" alt="The Scroll Trap" class="section-img mb-3">
+        <div class="stat-box">
+          <div style="font-size:1.5rem;">70%</div>
+          <div class="small text-muted">of young adults report feeling lonelier</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 2 -->
+<section id="resources" style="background:#f4f6f8;">
+  <div class="container">
+    <div class="row align-items-center gy-4 flex-md-row-reverse">
+      <div class="col-md-6 text-center">
+        <img src="imageB.jpg" alt="Reconnection" class="section-img">
+      </div>
+      <div class="col-md-6">
+        <h3>Reconnecting in the Age of Screens</h3>
+        <div class="wirebox mt-3">
+          <p>Join weekly digital detox events, guided walks, and community meet-ups. Relearn the art of presence and connection.</p>
+          <div class="quote-box mt-3">
+            <strong>Dr. Elise Turner</strong>
+            <p>“Reconnection begins with small choices — one screen-free moment at a time.”</p>
+          </div>
+          <button class="btn btn-outline-primary mt-3">Join a #ScreenFreeSunday</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section id="contact">
+  <div class="container text-center">
+    <h3>A Call to (Re)connect</h3>
+    <p class="mt-3">Start small: take 10-minute screen breaks, call a friend, or walk without your phone.</p>
+
+    <div class="d-flex justify-content-center gap-3 mt-3 flex-wrap">
+      <div class="text-center">
+        <div class="bg-white shadow-sm rounded-3 p-3 mb-1">📱</div>
+        <small>Phone</small>
+      </div>
+      <div class="text-center">
+        <div class="bg-white shadow-sm rounded-3 p-3 mb-1">🚶</div>
+        <small>Walk</small>
+      </div>
+      <div class="text-center">
+        <div class="bg-white shadow-sm rounded-3 p-3 mb-1">💬</div>
+        <small>Chat</small>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <button class="btn btn-primary me-2">Share Your Story</button>
+      <button class="btn btn-outline-secondary">Join Event</button>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container text-center">
+    <h5 class="mb-3">Digital Loneliness Project</h5>
+    <p>Helping people reconnect with life beyond screens.</p>
+    <div class="mt-3">
+      <a href="#"><i class="fab fa-facebook-f fa-lg"></i></a>
+      <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+      <a href="#"><i class="fab fa-instagram fa-lg"></i></a>
+    </div>
+    <div class="mt-3 small">© 2025 Digital Loneliness | info@digitalwellness.org</div>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
